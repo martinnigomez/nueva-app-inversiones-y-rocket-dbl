@@ -1,7 +1,7 @@
 {
  "meta": {
   "corte_ikitech": "2026-11-10",
-  "corte_clickup": "2026-11-18",
+  "corte_clickup": "2026-12-03",
   "fin_desarrollo": "2026-12-25",
   "sprint": {
    "nombre": "Sprint 3 Q4",
@@ -13,21 +13,25 @@
   "roadmap": {
    "inicio": "2026-08-03",
    "semanas": 21,
-   "semana_actual": "W16 (16 al 20 de noviembre)"
+   "semana_actual": "W18 (30 de noviembre al 4 de diciembre)"
   },
   "hoja_epicas_id": "1ppmnxwuSuAYu_wVHufkso09R5B5U84FxH-aPxkdUc1Q",
   "registro_riesgos_id": "1dz-XO0HHDgLIEV8HsWyXQdxLIC30WpR0",
   "seguimiento_pendientes_id": "1l6sksDINVmt9QrNMBWtDe6Hf7xiBl7Fx",
-  "seguimiento_pendientes_html_id": "1fgXJDQ4Yvtw13bOjB9xhZRJDgk85qfo_"
+  "seguimiento_pendientes_html_id": "1fgXJDQ4Yvtw13bOjB9xhZRJDgk85qfo_",
+  "mvp": {
+   "rocket": "2026-12-23",
+   "n4": "2027-01-29"
+  }
  },
  "hero": {
   "titulo": "Cuenta Digital N4 y Rocket",
-  "objetivo": "Construir junto con Ikitech la nueva app de Consubanco para abrir la Cuenta Digital N4 y las cuentas de inversión para menores de edad de Rocket, con fin de desarrollo planeado para el 25 de diciembre de 2026.",
-  "contexto": "Línea base de 18 semanas, del 24 de agosto al 25 de diciembre. Estamos en la semana 1 del Sprint 3 Q4 de ClickUp (16 de noviembre al 7 de diciembre), que en el plan de Ikitech corresponde al Sprint 5. Los pendientes de los hitos 1 y 2 pasaron a este sprint, con cierre ajustado al 7 de diciembre."
+  "objetivo": "Construir junto con Ikitech la nueva app de Consubanco para abrir la Cuenta Digital N4 y las cuentas de inversión para menores de edad de Rocket. La entrega del MVP está planeada para el 23 de diciembre de 2026 en Cuenta Rocket y para el 29 de enero de 2027 en la Nueva App Inversiones.",
+  "contexto": "Estamos en la última semana del Sprint 3 Q4 de ClickUp (16 de noviembre al 7 de diciembre); el Sprint 4 Q4 va del 7 al 28 de diciembre. El plan de Ikitech, actualizado al 10 de noviembre, mantiene el fin de desarrollo al 25 de diciembre."
  },
  "rail": {
   "inicio": "2026-08-03",
-  "fin": "2026-12-25",
+  "fin": "2027-01-29",
   "hitos": [
    [
     "2026-08-03",
@@ -72,15 +76,28 @@
     "b"
    ],
    [
-    "2026-12-25",
-    "25 dic",
-    "Hito 3: Fin de desarrollo",
+    "2026-12-23",
+    "23 dic",
+    "MVP Cuenta Rocket",
+    "key",
+    "a"
+   ],
+   [
+    "2027-01-29",
+    "29 ene",
+    "MVP Nueva App Inversiones",
     "key",
     "a end"
    ]
   ]
  },
  "alertas": [
+  {
+   "titulo": "Fechas de entrega del MVP",
+   "estado": "curso",
+   "etiqueta": "Nuevo",
+   "texto": "Se definieron las fechas de entrega del MVP: Cuenta Rocket el 23 de diciembre de 2026 y Nueva App Inversiones el 29 de enero de 2027. El MVP de Rocket considera 79 HUs marcadas como 1er MVP en ClickUp: 46 completadas, 15 en desarrollo (entre ellas 8 de transferencias) y 18 refinadas por iniciar."
+  },
   {
    "titulo": "Ambiente de pruebas",
    "estado": "dep",
@@ -91,19 +108,13 @@
    "titulo": "Definiciones de Rocket",
    "estado": "dep",
    "etiqueta": "Requiere atención",
-   "texto": "Buen avance en el seguimiento de pendientes con negocio y TI: de 52 pendientes registrados, 34 ya están cerrados o entregados. Ya quedaron definidas las transferencias desde la cuenta Rocket, la contraseña de acceso, los límites por tutor y las reglas de tareas y misiones, y el banco entregó los servicios de simulación y contratación de inversiones y de apartados de ahorro. Siguen en curso: las HUs de transferencias (grooming del 18 de noviembre), el cuestionario KYC con el área de PLD, la creación del producto Rocket en el core, la validación del RFC del menor, el proveedor para el acta de nacimiento y los formatos de contrato y expediente."
+   "texto": "De 69 pendientes registrados con negocio y TI, 44 ya están cerrados o entregados. Siguen en curso: las pruebas integradas de transferencias (10 y 11 de diciembre), la lectura del acta de nacimiento con una solución propia (a partir de la semana del 7 de diciembre), los contratos y el expediente, el cuestionario KYC con PLD, las notificaciones push y la creación del producto Rocket en el core."
   },
   {
-   "titulo": "Fechas de Rocket tentativas",
-   "estado": "curso",
-   "etiqueta": "En ajuste",
-   "texto": "El alcance de Rocket se amplió con transferencias, que no estaban contempladas al inicio del proyecto. Por eso las fechas de Rocket en el roadmap son tentativas: los pendientes de la apertura del tutor y de la consola del menor pasaron al cierre del Sprint 3 Q4 (7 de diciembre), y la planeación se ajustará cuando queden refinadas las HUs de transferencias."
-  },
-  {
-   "titulo": "HUs del Home de inversiones",
+   "titulo": "Home principal de la app",
    "estado": "curso",
    "etiqueta": "Siguiente paso",
-   "texto": "Ya se tienen 23 HUs del Home de inversiones por refinar. Se revisarán la próxima semana (23 al 27 de noviembre) para que queden listas para desarrollo."
+   "texto": "Las 25 HUs del Home principal ya están en ClickUp (cuentas, accesos rápidos, movimientos, simulador e inversión, transferencias, perfil y notificaciones) y siguen por refinar. Son parte del MVP de la Nueva App Inversiones del 29 de enero, por lo que el siguiente paso es refinarlas en diciembre."
   },
   {
    "titulo": "Front listo, back en marcha",
@@ -115,13 +126,13 @@
    "titulo": "Actualización de Incode",
    "estado": "curso",
    "etiqueta": "En marcha",
-   "texto": "La lectura de la INE y la validación biométrica con Incode ya están completas en N4 y Rocket (13 de noviembre). Quedan ajustes finales de la captura de INE en N4 y la lectura del acta de nacimiento en Rocket."
+   "texto": "La lectura de la INE y la validación biométrica con Incode ya están completas en N4 y Rocket. Para el acta de nacimiento, Incode no la reconoce, así que se probará una solución propia de lectura a partir de la semana del 7 de diciembre."
   },
   {
    "titulo": "Más HUs completadas",
    "estado": "hecho",
    "etiqueta": "Listo",
-   "texto": "Ya son 29 HUs completadas. El 13 de noviembre se cerraron en N4 la confirmación de datos de la INE, la verificación de CURP ante RENAPO, la biometría, el domicilio y los datos fiscales; en Rocket, los datos de contacto, la INE y biometría del adulto, el domicilio y la contraseña de acceso. En la consola del menor ya están listas la pantalla de carga (9 nov) y el inicio de sesión (12 nov)."
+   "texto": "Ya son 64 HUs completadas. El 1 de diciembre se cerraron 37 HUs de Rocket: la apertura del tutor (cuestionarios, saldo promedio, RFC del menor y parentesco), la cuenta en la app (apartados, movimientos, perfil, menú lateral, estados de cuenta y biométricos) y la consola del menor (Home, naves, activación, perfil y detalle de cuenta). Sus pruebas de QA están en curso."
   }
  ],
  "proyectos": [
@@ -253,8 +264,8 @@
    "Requiere atención",
    "dep",
    "#E75301",
-   "34 de 52 pendientes de seguimiento cerrados o entregados. En curso: HUs de transferencias, cuestionario KYC, producto Rocket en el core, RFC del menor, acta de nacimiento y formatos de contrato.",
-   "Refinar las HUs de transferencias y cerrar el cuestionario KYC con PLD."
+   "44 de 69 pendientes de seguimiento cerrados o entregados. En curso: transferencias, acta de nacimiento, contratos y expediente, cuestionario KYC y producto Rocket en el core.",
+   "Cerrar a tiempo los pendientes del MVP de Rocket (23 dic)."
   ],
   [
    "CSB-DEP-03",
@@ -672,10 +683,23 @@
    "2026-12-04"
   ],
   [
+   "23 dic 2026",
+   "Entrega del MVP de Cuenta Rocket",
+   "79 HUs marcadas como 1er MVP en ClickUp: apertura del tutor, cuenta en la app, consola del menor y transferencias",
+   "2026-12-23",
+   "key"
+  ],
+  [
    "25 dic 2026",
-   "Hito 3: Fin de desarrollo",
+   "Fin de desarrollo (plan de Ikitech)",
    "App lista para UAT y Friends & Family (Sprint 6)",
-   "2026-12-25",
+   "2026-12-25"
+  ],
+  [
+   "29 ene 2027",
+   "Entrega del MVP de la Nueva App Inversiones",
+   "Cuenta Digital N4, inicio de sesión, Home principal, simulador e inversiones",
+   "2027-01-29",
    "key"
   ]
  ],
@@ -936,27 +960,27 @@
   ],
   "hitos": [
    [
-    "13 nov 2026",
-    "Cierre del Sprint 2 Q4",
-    "N4: domicilio, INE, CURP, biometría y datos fiscales completados",
-    "done"
-   ],
-   [
     "16 nov 2026",
     "Arranque del Sprint 3 Q4",
     "Carry over de los hitos 1 y 2",
     "done"
    ],
    [
-    "4 dic 2026",
-    "Prueba de desempeño y carga",
-    "500 solicitudes por segundo",
-    ""
+    "1 dic 2026",
+    "37 HUs de Rocket completadas",
+    "Apertura, cuenta en la app y consola del menor",
+    "done"
    ],
    [
     "7 dic 2026",
-    "Cierre ajustado de los hitos 1 y 2",
-    "Onboarding N4, apertura y consola Rocket",
+    "Arranque del Sprint 4 Q4",
+    "Del 7 al 28 de diciembre",
+    ""
+   ],
+   [
+    "23 dic 2026",
+    "MVP Cuenta Rocket",
+    "Entrega del MVP",
     "key"
    ]
   ]
@@ -1141,6 +1165,12 @@
    "18 nov",
    "Servicios",
    "El banco entregó los servicios de simulación y contratación de inversiones, apartados de ahorro, ambientes y credenciales; definidas las reglas de tareas y misiones de Rocket"
+  ],
+  [
+   "2026-12-01",
+   "1 dic",
+   "Rocket",
+   "37 HUs de Rocket completadas en desarrollo: apertura del tutor, cuenta en la app y consola del menor; pruebas de QA en curso"
   ]
  ],
  "equipo": [

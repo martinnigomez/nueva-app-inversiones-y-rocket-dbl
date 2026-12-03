@@ -415,7 +415,7 @@ td.muted{color:var(--ink-2)}
 <section class="panel" id="panel-tablero" role="tabpanel" aria-labelledby="tab-tablero" tabindex="0">
   <div class="hero">
     <div><h2 class="hero__title" id="hero-t"></h2><p class="hero__objective" id="hero-o"></p><p class="hero__context" id="hero-c"></p></div>
-    <div class="countdown"><span class="countdown__num" id="cd-num">—</span><span class="countdown__txt">días para el fin de desarrollo</span><span class="countdown__date" id="cd-date"></span></div>
+    <div class="countdown"><span class="countdown__num" id="cd-num">—</span><span class="countdown__txt" id="cd-txt">días para el MVP de Rocket</span><span class="countdown__date" id="cd-date"></span><span class="countdown__date" id="cd-2"></span></div>
     <div class="hero__rail"><div class="rail" id="rail"></div></div>
   </div>
   <div class="split">
@@ -523,7 +523,7 @@ const M=R.meta, SP=M.sprint;
 /* ---------- Textos generales ---------- */
 document.getElementById("mh-meta").innerHTML = `Plan de Ikitech al <strong>${fC(M.corte_ikitech)}</strong> · ClickUp al ${fC(M.corte_clickup).replace(/ \d{4}$/,"")}<br>${SP.nombre}${SP.ikitech?` (${SP.ikitech} de Ikitech)`:` (${SP.clickup} en ClickUp)`} · ${D(SP.inicio).getDate()}${D(SP.inicio).getMonth()!==D(SP.fin).getMonth()?" "+MES[D(SP.inicio).getMonth()]:""} – ${D(SP.fin).getDate()} ${MES[D(SP.fin).getMonth()]}`;
 document.getElementById("hero-t").textContent=R.hero.titulo; document.getElementById("hero-o").textContent=R.hero.objetivo; document.getElementById("hero-c").textContent=R.hero.contexto;
-document.getElementById("cd-date").textContent=fL(M.fin_desarrollo);
+document.getElementById("cd-date").textContent="Entrega del MVP: "+fL(M.mvp.rocket);
 document.getElementById("proy-meta").textContent=`Avance real reportado por Ikitech al ${fL(M.corte_ikitech).replace(/ de \d{4}$/,"")}, por componente técnico y su peso en cada proyecto.`;
 document.getElementById("rm-desc").textContent=`Master gantt de Ikitech: ${M.roadmap.semanas} semanas, del Sprint 0 de preparación (${fL(M.roadmap.inicio).replace(/ de \d{4}$/,"")}) al fin de desarrollo (${fL(M.fin_desarrollo)}). La semana actual es la ${M.roadmap.semana_actual}.`;
 document.getElementById("hu-desc").textContent=`Avance funcional por HU con datos de ClickUp al ${fL(M.corte_clickup).replace(/ de \d{4}$/,"")}. Complementa el avance técnico por componente que reporta Ikitech.`;
@@ -549,7 +549,8 @@ const wip = DATA.filter(r=>r.etapa==="En progreso");
 const tAv = avg(DATA.map(r=>r.avance));
 const sC = 100*cnt(DATA,"Completada")/DATA.length, sF = 50*wip.reduce((s,r)=>s+r.f,0)/DATA.length, sB = 50*wip.reduce((s,r)=>s+r.b,0)/DATA.length;
 const frontOk = wip.filter(r=>r.f===1).length;
-document.getElementById("cd-num").textContent = Math.max(0,Math.round((D(R.meta.fin_desarrollo)-HOY)/864e5));
+document.getElementById("cd-num").textContent = Math.max(0,Math.round((D(R.meta.mvp.rocket)-HOY)/864e5));
+document.getElementById("cd-2").textContent = `${Math.max(0,Math.round((D(R.meta.mvp.n4)-HOY)/864e5))} días para el MVP de la Nueva App Inversiones (${fL(R.meta.mvp.n4)})`;
 document.querySelectorAll("[data-ir]").forEach(b=>b.addEventListener("click",()=>openTab(b.dataset.ir)));
 document.getElementById("res-total").innerHTML = `${pct(tAv)}<small>avance general</small>`;
 const stk=document.getElementById("res-stack");

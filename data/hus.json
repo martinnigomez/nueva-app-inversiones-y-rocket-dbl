@@ -11,7 +11,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Experiencia",
@@ -25,7 +26,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Experiencia",
@@ -39,7 +41,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Experiencia",
@@ -53,7 +56,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Experiencia",
@@ -67,7 +71,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Experiencia",
@@ -81,7 +86,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Experiencia",
@@ -95,7 +101,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Onboarding",
@@ -109,7 +116,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Onboarding",
@@ -120,10 +128,11 @@
   "nota": "Front listo; integración de contenidos en curso",
   "link": "https://app.clickup.com/t/86bay44j7",
   "f": 1.0,
-  "b": 0.5,
-  "avance": 75,
+  "b": 1.0,
+  "avance": 100,
   "fs": "Listo",
-  "bs": "En curso"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Onboarding",
@@ -137,7 +146,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Onboarding",
@@ -151,7 +161,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Onboarding",
@@ -165,7 +176,8 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Onboarding",
@@ -207,7 +219,8 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Inicio de sesión",
@@ -221,7 +234,8 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Inicio de sesión",
@@ -235,7 +249,8 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Inicio de sesión",
@@ -249,7 +264,8 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Inicio de sesión",
@@ -263,7 +279,8 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Inicio de sesión",
@@ -277,7 +294,8 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Inicio de sesión",
@@ -291,7 +309,8 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Cuenta Digital N4",
@@ -305,7 +324,8 @@
   "b": 1.0,
   "avance": 50,
   "fs": "En curso",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Cuenta Digital N4",
@@ -319,7 +339,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Cuenta Digital N4",
@@ -333,7 +354,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Cuenta Digital N4",
@@ -347,7 +369,8 @@
   "b": 0.7,
   "avance": 35,
   "fs": "Pendiente",
-  "bs": "En curso"
+  "bs": "En curso",
+  "mvp": false
  },
  {
   "epica": "Cuenta Digital N4",
@@ -361,7 +384,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Cuenta Digital N4",
@@ -375,7 +399,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Cuenta Digital N4",
@@ -389,7 +414,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Cuenta Digital N4",
@@ -403,7 +429,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Cuenta Digital N4",
@@ -417,7 +444,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Cuenta Digital N4",
@@ -459,7 +487,8 @@
   "b": 1.0,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Cuenta Digital N4",
@@ -473,7 +502,8 @@
   "b": 0.0,
   "avance": 50,
   "fs": "Listo",
-  "bs": "En curso"
+  "bs": "En curso",
+  "mvp": false
  },
  {
   "epica": "Cuenta Digital N4",
@@ -521,15 +551,16 @@
   "epica": "Rocket",
   "codigo": "HU0024",
   "nombre": "Landing: información general y requisitos",
-  "etapa": "En progreso",
+  "etapa": "Completada",
   "devs": "Dev02 · Dev03",
-  "nota": "",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bb4xaem",
-  "f": 1.0,
-  "b": 1.0,
+  "f": 1,
+  "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
@@ -543,21 +574,23 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
   "codigo": "HU0026",
   "nombre": "Código de confirmación",
-  "etapa": "En progreso",
+  "etapa": "Completada",
   "devs": "Dev04",
-  "nota": "Front terminado (3 nov)",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bb4xkn2",
-  "f": 1.0,
-  "b": 0,
-  "avance": 50,
+  "f": 1,
+  "b": 1,
+  "avance": 100,
   "fs": "Listo",
-  "bs": "Pendiente"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
@@ -571,7 +604,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
@@ -585,7 +619,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
@@ -599,7 +634,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
@@ -613,105 +649,113 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
   "codigo": "HU0031",
   "nombre": "Ocupación laboral",
-  "etapa": "En progreso",
+  "etapa": "Completada",
   "devs": "Dev05",
-  "nota": "",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bbw37a3",
-  "f": 1.0,
-  "b": 0.0,
-  "avance": 50,
+  "f": 1,
+  "b": 1,
+  "avance": 100,
   "fs": "Listo",
-  "bs": "Pendiente"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
   "codigo": "HU0032",
   "nombre": "Origen de recursos",
-  "etapa": "En progreso",
+  "etapa": "Completada",
   "devs": "Dev05",
-  "nota": "",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bbw3b6n",
-  "f": 1.0,
-  "b": 0.0,
-  "avance": 50,
+  "f": 1,
+  "b": 1,
+  "avance": 100,
   "fs": "Listo",
-  "bs": "Pendiente"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
   "codigo": "HU0033",
   "nombre": "Uso de la cuenta",
-  "etapa": "En progreso",
+  "etapa": "Completada",
   "devs": "Dev05",
-  "nota": "",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bbw3dex",
-  "f": 1.0,
-  "b": 0.0,
-  "avance": 50,
+  "f": 1,
+  "b": 1,
+  "avance": 100,
   "fs": "Listo",
-  "bs": "Pendiente"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
   "codigo": "HU0034",
   "nombre": "Uso de los recursos",
-  "etapa": "En progreso",
+  "etapa": "Completada",
   "devs": "Dev05",
-  "nota": "",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bbw3f73",
-  "f": 1.0,
-  "b": 0.0,
-  "avance": 50,
+  "f": 1,
+  "b": 1,
+  "avance": 100,
   "fs": "Listo",
-  "bs": "Pendiente"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
   "codigo": "HU0035",
   "nombre": "Cargo en el gobierno (PEP)",
-  "etapa": "En progreso",
+  "etapa": "Completada",
   "devs": "Dev05",
-  "nota": "",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bbw3jh6",
-  "f": 1.0,
-  "b": 0.0,
-  "avance": 50,
+  "f": 1,
+  "b": 1,
+  "avance": 100,
   "fs": "Listo",
-  "bs": "Pendiente"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
   "codigo": "HU0036",
   "nombre": "Saldo promedio de depósito",
-  "etapa": "En progreso",
+  "etapa": "Completada",
   "devs": "Dev05",
-  "nota": "",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bbw3kp0",
-  "f": 1.0,
-  "b": 0.0,
-  "avance": 50,
+  "f": 1,
+  "b": 1,
+  "avance": 100,
   "fs": "Listo",
-  "bs": "Pendiente"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
   "codigo": "HU0037",
   "nombre": "Cuestionario de vulnerabilidad",
-  "etapa": "En progreso",
+  "etapa": "Completada",
   "devs": "Dev05",
-  "nota": "",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bbw3mp1",
-  "f": 1.0,
-  "b": 1.0,
+  "f": 1,
+  "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
@@ -722,24 +766,26 @@
   "nota": "Front terminado el 14 oct",
   "link": "https://app.clickup.com/t/86bbw3yba",
   "f": 1.0,
-  "b": 0.0,
-  "avance": 50,
+  "b": 1.0,
+  "avance": 100,
   "fs": "Listo",
-  "bs": "En curso"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
   "codigo": "HU0039",
   "nombre": "Si es cliente: documentación y código SMS",
-  "etapa": "Refinada, por iniciar",
+  "etapa": "En progreso",
   "devs": "Dev02",
-  "nota": "",
+  "nota": "En revisión",
   "link": "https://app.clickup.com/t/86bbw411m",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1.0,
+  "b": 1.0,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
@@ -750,10 +796,11 @@
   "nota": "",
   "link": "https://app.clickup.com/t/86bbw43z4",
   "f": 1.0,
-  "b": 0.0,
-  "avance": 50,
+  "b": 0.71,
+  "avance": 86,
   "fs": "Listo",
-  "bs": "Pendiente"
+  "bs": "En curso",
+  "mvp": true
  },
  {
   "epica": "Rocket",
@@ -763,11 +810,12 @@
   "devs": "",
   "nota": "Nueva HU, refinada",
   "link": "https://app.clickup.com/t/86bcd4he8",
-  "f": 0,
+  "f": 1.0,
   "b": 0.67,
-  "avance": 33,
-  "fs": "Pendiente",
-  "bs": "En curso"
+  "avance": 83,
+  "fs": "Listo",
+  "bs": "En curso",
+  "mvp": true
  },
  {
   "epica": "Rocket",
@@ -781,7 +829,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Rocket",
@@ -801,15 +850,16 @@
   "epica": "Manejo cuenta Rocket",
   "codigo": "HU0043",
   "nombre": "Home de la cuenta Rocket",
-  "etapa": "Completada",
+  "etapa": "En progreso",
   "devs": "Dev02 · Dev05",
   "nota": "Completada el 26 oct",
   "link": "https://app.clickup.com/t/86bcd5n33",
-  "f": 1,
-  "b": 1,
-  "avance": 100,
+  "f": 1.0,
+  "b": 0.5,
+  "avance": 75,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "En curso",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
@@ -823,7 +873,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
@@ -837,7 +888,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
@@ -885,29 +937,31 @@
   "epica": "Consola Rocket",
   "codigo": "HU0046",
   "nombre": "Activación de cuenta del menor con enlace de acceso",
-  "etapa": "En progreso",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Arrancó en el Sprint 4",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcd6hj1",
-  "f": 1.0,
-  "b": 0,
-  "avance": 50,
+  "f": 1,
+  "b": 1,
+  "avance": 100,
   "fs": "Listo",
-  "bs": "Pendiente"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
   "codigo": "HU0047",
   "nombre": "Activación de cuenta del menor con código de acceso",
-  "etapa": "En progreso",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Arrancó en el Sprint 4",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcd6wdg",
-  "f": 1.0,
-  "b": 0,
-  "avance": 50,
+  "f": 1,
+  "b": 1,
+  "avance": 100,
   "fs": "Listo",
-  "bs": "Pendiente"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
@@ -915,27 +969,29 @@
   "nombre": "Inicio de sesión en la consola",
   "etapa": "Completada",
   "devs": "",
-  "nota": "Completada el 12 nov",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcd72d7",
   "f": 1,
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
   "codigo": "HU0049",
   "nombre": "Recuperación de contraseña en la consola",
-  "etapa": "Refinada, por iniciar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcd79d7",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
@@ -963,7 +1019,8 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Cimentación técnica",
@@ -977,7 +1034,8 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": false
  },
  {
   "epica": "Cimentación técnica",
@@ -991,7 +1049,8 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Cimentación técnica",
@@ -1005,7 +1064,8 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Cimentación técnica",
@@ -1019,55 +1079,59 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0062",
   "nombre": "Apartados de ahorro: edición",
-  "etapa": "Por refinar",
+  "etapa": "En progreso",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcuhrcm",
-  "f": 0,
+  "f": 1.0,
   "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "avance": 50,
+  "fs": "Listo",
+  "bs": "Pendiente",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0061",
   "nombre": "Naves de ahorro: detalle",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcuh8dh",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0059",
   "nombre": "Apartados de ahorro: vista general",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcuh6cw",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0058",
   "nombre": "Aviso al adulto por nave creada desde la consola",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcuh2wu",
@@ -1075,13 +1139,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0057",
   "nombre": "Aviso de apartado creado desde la consola",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcugrwm",
@@ -1089,41 +1154,44 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0056",
   "nombre": "Apartados de ahorro: creación",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcugdhz",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0055",
   "nombre": "Apartados de ahorro: introducción",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcug8v5",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
-  "codigo": "HU0091-1",
+  "codigo": "HU0074-1",
   "nombre": "Mensajes de la pantalla de carga",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcna7b3",
@@ -1131,111 +1199,89 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
   "codigo": "HU0054",
   "nombre": "Consulta y actualización del perfil",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcn4364",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
   "codigo": "HU0053",
   "nombre": "Consulta y filtrado de movimientos",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcn42ke",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
   "codigo": "HU0052",
   "nombre": "Detalle de la cuenta Rocket",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcn41rv",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
   "codigo": "HU0051",
   "nombre": "Menú lateral de Rocket",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcn41gg",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
-  "codigo": "HU0112",
-  "nombre": "Mapeo de errores",
-  "etapa": "Por refinar",
-  "devs": "",
-  "nota": "Nueva HU en ClickUp",
-  "link": "https://app.clickup.com/t/86bcn3uu0",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
- },
- {
-  "epica": "Consola Rocket",
-  "codigo": "HU0111",
+  "codigo": "HU0081",
   "nombre": "Actualización de contraseña",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcn3uhc",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
-  "codigo": "HU0110",
-  "nombre": "Perfil, configuración y cierre de sesión",
-  "etapa": "Por refinar",
-  "devs": "",
-  "nota": "Nueva HU en ClickUp",
-  "link": "https://app.clickup.com/t/86bcn3u6u",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
- },
- {
-  "epica": "Consola Rocket",
-  "codigo": "HU0109",
+  "codigo": "HU0087",
   "nombre": "Notificaciones",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcn361x",
@@ -1243,13 +1289,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
   "codigo": "HU0100",
   "nombre": "Eliminar misiones",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcn35py",
@@ -1257,13 +1304,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Consola Rocket",
   "codigo": "HU0099",
   "nombre": "Editar misiones",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcn35ct",
@@ -1271,13 +1319,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Consola Rocket",
   "codigo": "HU0098",
   "nombre": "Crear misiones",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcn3516",
@@ -1285,55 +1334,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Consola Rocket",
-  "codigo": "HU0105",
-  "nombre": "Misiones",
-  "etapa": "Por refinar",
-  "devs": "",
-  "nota": "Nueva HU en ClickUp",
-  "link": "https://app.clickup.com/t/86bcn30mu",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
- },
- {
-  "epica": "Consola Rocket",
-  "codigo": "HU0104",
-  "nombre": "Eliminar nave de ahorro",
-  "etapa": "Por refinar",
-  "devs": "",
-  "nota": "Nueva HU en ClickUp",
-  "link": "https://app.clickup.com/t/86bcn3086",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
- },
- {
-  "epica": "Consola Rocket",
-  "codigo": "HU0103",
-  "nombre": "Editar nave de ahorro",
-  "etapa": "Por refinar",
-  "devs": "",
-  "nota": "Nueva HU en ClickUp",
-  "link": "https://app.clickup.com/t/86bcn2zzw",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
- },
- {
-  "epica": "Consola Rocket",
-  "codigo": "HU0094",
+  "codigo": "HU0077",
   "nombre": "Crear nave de ahorro",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcn2znr",
@@ -1341,69 +1349,44 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
-  "codigo": "HU0101",
-  "nombre": "Nave de ahorro",
-  "etapa": "Por refinar",
-  "devs": "",
-  "nota": "Nueva HU en ClickUp",
-  "link": "https://app.clickup.com/t/86bcn2zcn",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
- },
- {
-  "epica": "Consola Rocket",
-  "codigo": "HU0103",
-  "nombre": "Inversiones",
-  "etapa": "Por refinar",
-  "devs": "",
-  "nota": "Nueva HU en ClickUp",
-  "link": "https://app.clickup.com/t/86bcn2z3w",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
- },
- {
-  "epica": "Consola Rocket",
-  "codigo": "HU0103",
+  "codigo": "HU0083",
   "nombre": "Diseño de la tarjeta",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcn2yvn",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
-  "codigo": "HU0102",
+  "codigo": "HU0080",
   "nombre": "Perfil, configuración y cierre de sesión",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcn2yg4",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
   "codigo": "HU0101",
   "nombre": "Notificaciones",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcn2y72",
@@ -1411,13 +1394,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Consola Rocket",
   "codigo": "HU0097",
   "nombre": "Misiones",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcn2rqc",
@@ -1425,13 +1409,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Consola Rocket",
-  "codigo": "HU0096",
+  "codigo": "HU0079",
   "nombre": "Eliminar nave de ahorro",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcn2qz5",
@@ -1439,13 +1424,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
-  "codigo": "HU0095",
+  "codigo": "HU0078",
   "nombre": "Editar nave de ahorro",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcn2qn4",
@@ -1453,39 +1439,42 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
-  "codigo": "HU0093",
+  "codigo": "HU0076",
   "nombre": "Naves de ahorro",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcn2qcb",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
   "codigo": "HU0075",
   "nombre": "Home de la consola",
-  "etapa": "En progreso",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "En revisión",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bcn2q7x",
-  "f": 1.0,
-  "b": 0,
-  "avance": 50,
+  "f": 1,
+  "b": 1,
+  "avance": 100,
   "fs": "Listo",
-  "bs": "Pendiente"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Consola Rocket",
-  "codigo": "HU0091",
+  "codigo": "HU0074",
   "nombre": "Pantalla de carga de la consola",
   "etapa": "Completada",
   "devs": "",
@@ -1495,13 +1484,14 @@
   "b": 1,
   "avance": 100,
   "fs": "Listo",
-  "bs": "Listo"
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
   "codigo": "HU0050",
   "nombre": "Home para clientes sin tarjeta de débito",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bcmq7n2",
@@ -1509,13 +1499,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0071",
   "nombre": "Registro y envío de la geolocalización",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bd1jmr6",
@@ -1523,25 +1514,27 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0070",
   "nombre": "Regla de creación de cuentas",
-  "etapa": "Por refinar",
+  "etapa": "Completada",
   "devs": "",
-  "nota": "Nueva HU en ClickUp",
+  "nota": "Completada el 1 dic (QA en curso)",
   "link": "https://app.clickup.com/t/86bd1hp82",
-  "f": 0,
-  "b": 0,
-  "avance": 0,
-  "fs": "",
-  "bs": ""
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0068",
   "nombre": "Tareas: detalle de tareas vencidas",
   "etapa": "Por refinar",
   "devs": "",
@@ -1551,11 +1544,12 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0069",
   "nombre": "Tareas: notificaciones",
   "etapa": "Por refinar",
   "devs": "",
@@ -1565,13 +1559,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0067",
   "nombre": "Tareas: detalle de tareas completadas",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bd13kzb",
@@ -1579,13 +1574,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0066",
   "nombre": "Tareas: detalle de tareas por revisar",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bd135hu",
@@ -1593,13 +1589,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0065",
   "nombre": "Tareas: detalle de tareas asignadas",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bd12rzc",
@@ -1607,13 +1604,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0060",
   "nombre": "Tareas: listado",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bd10d4w",
@@ -1621,13 +1619,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0064",
   "nombre": "Tareas: creación",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bd0zwc4",
@@ -1635,13 +1634,14 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
  },
  {
   "epica": "Manejo cuenta Rocket",
-  "codigo": "—",
+  "codigo": "HU0063",
   "nombre": "Tareas: introducción y asignación",
-  "etapa": "Por refinar",
+  "etapa": "Refinada, por iniciar",
   "devs": "",
   "nota": "Nueva HU en ClickUp",
   "link": "https://app.clickup.com/t/86bd0zeag",
@@ -1649,6 +1649,847 @@
   "b": 0,
   "avance": 0,
   "fs": "",
-  "bs": ""
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Cimentación técnica",
+  "codigo": "—",
+  "nombre": "Convenciones de la API de experiencia (guía 1.8) y migración de rutas a inglés",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/1k5pz7wu85f",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Cimentación técnica",
+  "codigo": "—",
+  "nombre": "Observabilidad de punta a punta (trazas, métricas y logs en GCP)",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/1k5pz7wu85e",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Consola Rocket",
+  "codigo": "HU0113",
+  "nombre": "Consola Detalle de Cuenta y Movimientos",
+  "etapa": "Completada",
+  "devs": "",
+  "nota": "Completada el 1 dic (QA en curso)",
+  "link": "https://app.clickup.com/t/86bd73661",
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
+ },
+ {
+  "epica": "Rocket",
+  "codigo": "HU0110",
+  "nombre": "Apertura Parentezco",
+  "etapa": "Completada",
+  "devs": "",
+  "nota": "Completada el 1 dic (QA en curso)",
+  "link": "https://app.clickup.com/t/86bd6yt6y",
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
+ },
+ {
+  "epica": "Consola Rocket",
+  "codigo": "HU0112",
+  "nombre": "Consola Detalle de Nave de Ahorro",
+  "etapa": "Refinada, por iniciar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd6w584",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": true
+ },
+ {
+  "epica": "Consola Rocket",
+  "codigo": "HU0111",
+  "nombre": "Consola Agregar Dinero a Nave de Ahorro",
+  "etapa": "Refinada, por iniciar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd6w56m",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0109",
+  "nombre": "Banner de promoción para apertura de Cuenta Rocket",
+  "etapa": "Refinada, por iniciar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd6hfr7",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0108",
+  "nombre": "Refinamiento del Home de Rocket",
+  "etapa": "En progreso",
+  "devs": "",
+  "nota": "En revisión",
+  "link": "https://app.clickup.com/t/86bd64n48",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "En curso",
+  "bs": "Pendiente",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "—",
+  "nombre": "Misión de Inversión",
+  "etapa": "Refinada, por iniciar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5fv65",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Rocket",
+  "codigo": "HU114",
+  "nombre": "MTU inicial en la apertura Rocket",
+  "etapa": "Completada",
+  "devs": "",
+  "nota": "Completada el 1 dic (QA en curso)",
+  "link": "https://app.clickup.com/t/86bd5fv62",
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
+ },
+ {
+  "epica": "Rocket",
+  "codigo": "HU0106",
+  "nombre": "Validación de RFC del Menor en el proceso de Apertura",
+  "etapa": "Completada",
+  "devs": "",
+  "nota": "Completada el 1 dic (QA en curso)",
+  "link": "https://app.clickup.com/t/86bd5br7f",
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0097",
+  "nombre": "Centro de Notificaciones",
+  "etapa": "Refinada, por iniciar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd569vh",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0072",
+  "nombre": "Flujo de Transferencias",
+  "etapa": "Refinada, por iniciar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd4vk50",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0113",
+  "nombre": "Onboarding e Inicio de Sesión de Rocket",
+  "etapa": "Refinada, por iniciar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd63typ",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": true
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_009",
+  "nombre": "Pantalla introductoria",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5rygy",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_008",
+  "nombre": "Sección del Home y listado",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5rybz",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_007",
+  "nombre": "Simulador y contratación de inversión",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5ry68",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_006",
+  "nombre": "Transferencias - selección de destinatario",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5ry17",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_005",
+  "nombre": "Movimientos - consulta, búsqueda y filtros",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5rxma",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_004",
+  "nombre": "Detalle de cuenta principal",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5rx78",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_003",
+  "nombre": "Accesos rápidos del Home - Transferencias, Invertir, Apartados y Recibir",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5rv34",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_002",
+  "nombre": "Mis cuentas - carrusel de cuentas, ocultar saldo y tarjeta de apertura Rocket",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5rrqb",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_001",
+  "nombre": "Home principal - estructura, encabezado y navegación inferior",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5rjp8",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_025",
+  "nombre": "Detalle de movimiento",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m8dk",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_024",
+  "nombre": "Levantar una aclaración desde el detalle del movimiento",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m884",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_023",
+  "nombre": "Coach IA (Coach financiero)",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m83f",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_022",
+  "nombre": "Límite de transferencias",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m7z6",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_021",
+  "nombre": "Aclaraciones — vista general y detalle de seguimiento",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m7vc",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_020",
+  "nombre": "Constancias de retención — consulta y descarga",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m7nz",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_019",
+  "nombre": "Estados de cuenta — consulta y descarga",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m7kf",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_018",
+  "nombre": "Mi perfil — consulta y actualización de datos",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m7gh",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_017",
+  "nombre": "Activación de biométricos (verificar si le podemos llamar FaceID)",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m7dn",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_016",
+  "nombre": "Menú lateral y cierre de sesión",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m73r",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_015",
+  "nombre": "Preferencias de notificaciones",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m6zj",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_014",
+  "nombre": "Centro de notificaciones",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m6mp",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_013",
+  "nombre": "Indicadores financieros",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m6f0",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_012",
+  "nombre": "Novedades — carrusel de banners",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m69z",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_011",
+  "nombre": "Descubre — Refiere un amigo y Programa lazos",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m632",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Home principal",
+  "codigo": "HU_HM_010",
+  "nombre": "Recibir dinero — Transferencia SPEI y Depósito en efectivo",
+  "etapa": "Por refinar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5m5un",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": false
+ },
+ {
+  "epica": "Transferencias",
+  "codigo": "—",
+  "nombre": "Límites y Horarios Operativos",
+  "etapa": "Refinada, por iniciar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd5fv64",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0105",
+  "nombre": "Cerrar Sesión",
+  "etapa": "Completada",
+  "devs": "",
+  "nota": "Completada el 1 dic (QA en curso)",
+  "link": "https://app.clickup.com/t/86bd57w3y",
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0103",
+  "nombre": "¿Necesitas Ayuda?",
+  "etapa": "Completada",
+  "devs": "",
+  "nota": "Completada el 1 dic (QA en curso)",
+  "link": "https://app.clickup.com/t/86bd57vvy",
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0102",
+  "nombre": "Constancias",
+  "etapa": "Completada",
+  "devs": "",
+  "nota": "Completada el 1 dic (QA en curso)",
+  "link": "https://app.clickup.com/t/86bd57vnj",
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0101",
+  "nombre": "Estados de cuenta",
+  "etapa": "Completada",
+  "devs": "",
+  "nota": "Completada el 1 dic (QA en curso)",
+  "link": "https://app.clickup.com/t/86bd57vgw",
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0100",
+  "nombre": "Cambiar Contraseña",
+  "etapa": "Refinada, por iniciar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd57vcp",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0099",
+  "nombre": "Activación de biométricos",
+  "etapa": "Completada",
+  "devs": "",
+  "nota": "Completada el 1 dic (QA en curso)",
+  "link": "https://app.clickup.com/t/86bd57t8a",
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0098",
+  "nombre": "Límites por Beneficiario",
+  "etapa": "Refinada, por iniciar",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd575vq",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "",
+  "bs": "",
+  "mvp": true
+ },
+ {
+  "epica": "Manejo cuenta Rocket",
+  "codigo": "HU0097",
+  "nombre": "Límite Transacciones",
+  "etapa": "Completada",
+  "devs": "",
+  "nota": "Completada el 1 dic (QA en curso)",
+  "link": "https://app.clickup.com/t/86bd56gy6",
+  "f": 1,
+  "b": 1,
+  "avance": 100,
+  "fs": "Listo",
+  "bs": "Listo",
+  "mvp": true
+ },
+ {
+  "epica": "Transferencias",
+  "codigo": "HU0096",
+  "nombre": "Notificación de Transferencia Realizada",
+  "etapa": "En progreso",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd4uw2w",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "En curso",
+  "bs": "Pendiente",
+  "mvp": true
+ },
+ {
+  "epica": "Transferencias",
+  "codigo": "HU0095",
+  "nombre": "Aviso de Posibles Transferencias Duplicadas",
+  "etapa": "En progreso",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd4ujnr",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "En curso",
+  "bs": "Pendiente",
+  "mvp": true
+ },
+ {
+  "epica": "Transferencias",
+  "codigo": "HU0094",
+  "nombre": "Validación de información previo a acreditar transferencia",
+  "etapa": "En progreso",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd4u3ag",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "En curso",
+  "bs": "Pendiente",
+  "mvp": true
+ },
+ {
+  "epica": "Transferencias",
+  "codigo": "HU0093",
+  "nombre": "Gestión de Contingencia Operativa COA",
+  "etapa": "En progreso",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd4tvbx",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "En curso",
+  "bs": "Pendiente",
+  "mvp": true
+ },
+ {
+  "epica": "Transferencias",
+  "codigo": "HU0092",
+  "nombre": "Flujo de gestión de cuentas desde transferencias",
+  "etapa": "En progreso",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd4tnmz",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "En curso",
+  "bs": "Pendiente",
+  "mvp": true
+ },
+ {
+  "epica": "Transferencias",
+  "codigo": "HU0091",
+  "nombre": "Flujo de alta de cuentas desde transferencias",
+  "etapa": "En progreso",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd4tbj4",
+  "f": 0,
+  "b": 0,
+  "avance": 0,
+  "fs": "En curso",
+  "bs": "Pendiente",
+  "mvp": true
+ },
+ {
+  "epica": "Transferencias",
+  "codigo": "HU0090",
+  "nombre": "Captura de Información del Beneficiario y Ordenante",
+  "etapa": "En progreso",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd4nzm0",
+  "f": 0.0,
+  "b": 0.0,
+  "avance": 0,
+  "fs": "En curso",
+  "bs": "En curso",
+  "mvp": true
+ },
+ {
+  "epica": "Transferencias",
+  "codigo": "HU0089",
+  "nombre": "Puntos de Acceso Transferencias",
+  "etapa": "En progreso",
+  "devs": "",
+  "nota": "Nueva HU en ClickUp",
+  "link": "https://app.clickup.com/t/86bd4h2h1",
+  "f": 0.0,
+  "b": 0,
+  "avance": 0,
+  "fs": "En curso",
+  "bs": "Pendiente",
+  "mvp": true
  }
 ]

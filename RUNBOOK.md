@@ -12,7 +12,7 @@ Este documento es la guía que sigue Claude cada jueves a las 23:59 (hora de la 
 |---|---|---|
 | ClickUp | Espacio **CSB-Ikitech** (id `90146380570`) | Etapa de cada HU, avance front/back por subtareas, entregas recientes, quién trabaja en qué |
 | Hoja de épicas "Layout _Épicas y HU" | Google Sheets, id en `data/reporte.json` → `meta.hoja_epicas_id` | HUs del alcance que aún no existen en ClickUp (backlog) y nombres de épicas |
-| Master Gantt de Ikitech | Google Drive, archivo `consubanco_project_gantt_roadmap.xlsx` (fileId `1f0aMSS-JAf1Lst2H9VL68gUPf8-7KKgQ`). Ikitech lo actualiza en el mismo archivo. Nunca lo copies al repositorio público | Avance real por proyecto y componente, roadmap de 21 semanas, sprints, hitos, habilitadores del banco y alertas |
+| Roadmap de Ikitech (presentación) | Archivo que comparte Martín en el chat ("Roadmap Cuenta Rocket & Nueva App de Inversiones", versión de diciembre de 2026). **Desde el 3 dic de 2026 sustituye al Master Gantt** `consubanco_project_gantt_roadmap.xlsx` (fileId `1f0aMSS-JAf1Lst2H9VL68gUPf8-7KKgQ`), que Ikitech dejó de actualizar el 10 nov. Nunca lo copies al repositorio público | Avance real por proyecto y componente, roadmap de 21 semanas, sprints, hitos, habilitadores del banco y alertas |
 | Registro de riesgos ("Matris de Riesgos_Avances_Plataformas") | Google Drive, fileId `1dz-XO0HHDgLIEV8HsWyXQdxLIC30WpR0` (también en `meta.registro_riesgos_id`) | Contexto para los puntos de atención: avances en Incode, ambiente de QA y definiciones pendientes de Rocket |
 | Seguimiento de pendientes (Excel "Seguimiento de pendientes") | Google Drive, fileId `1l6sksDINVmt9QrNMBWtDe6Hf7xiBl7Fx` (`meta.seguimiento_pendientes_id`). Hay un resumen en HTML por corte, por ejemplo `1fgXJDQ4Yvtw13bOjB9xhZRJDgk85qfo_` ("Seguimiento de pendientes Rocket al 14-nov") | Pendientes de negocio, TI y proveedor (DEP-xx): qué se cerró, qué sigue en curso y con qué fecha |
 
@@ -60,7 +60,11 @@ Las listas de casos de prueba, sprints y Greenfield no son HUs y no se cuentan.
 
 Lee la hoja (id en `meta.hoja_epicas_id`) con el conector de Google Sheets. Agrega las HUs nuevas del alcance que no existan en ClickUp, con etapa **En backlog**. **Nunca** menciones en el reporte diferencias entre la hoja y ClickUp.
 
-## Paso 3. Master Gantt de Ikitech → `data/reporte.json`
+## Paso 3. Roadmap de Ikitech → `data/reporte.json`
+
+> **Cambio del 3 dic de 2026.** El Master Gantt xlsx ya no se actualiza. La fuente de hitos, fechas del MVP, sprints y avance por proyecto es la **presentación de roadmap de Ikitech** que comparte Martín (`proyectos` muestra hitos con su fecha en la columna `meta.col_peso = "Fecha"`; `meta.roadmap.sprints` y `meta.roadmap.descripcion` controlan el gantt). Para fechas y estado de las **dependencias del banco** manda el **seguimiento de pendientes (Excel, Paso 3c)**, que es la fuente más reciente: si el PDF y el Excel no coinciden, usa el Excel y toma del PDF solo lo que el Excel no tenga (por ejemplo pagaré NOM-151, guardias de fin de año, parámetros de inversión). Si Ikitech vuelve a actualizar el gantt, retoma las instrucciones de abajo.
+
+Instrucciones del Master Gantt (solo si Ikitech lo vuelve a actualizar):
 
 Lee el archivo con el conector de **Google Drive**:
 

@@ -1,8 +1,8 @@
 {
  "meta": {
-  "corte_ikitech": "2026-11-10",
+  "corte_ikitech": "2026-11-30",
   "corte_clickup": "2026-12-03",
-  "fin_desarrollo": "2026-12-25",
+  "fin_desarrollo": "2027-01-29",
   "sprint": {
    "nombre": "Sprint 3 Q4",
    "clickup": "SP3-Q4",
@@ -12,8 +12,51 @@
   },
   "roadmap": {
    "inicio": "2026-08-03",
-   "semanas": 21,
-   "semana_actual": "W18 (30 de noviembre al 4 de diciembre)"
+   "semanas": 26,
+   "semana_actual": "W18 (30 de noviembre al 4 de diciembre)",
+   "sprints": [
+    [
+     "S0 · prep.",
+     0,
+     3
+    ],
+    [
+     "Sprint 1",
+     3,
+     6
+    ],
+    [
+     "Sprint 2",
+     6,
+     9
+    ],
+    [
+     "Sprint 3",
+     9,
+     12
+    ],
+    [
+     "Sprint 4",
+     12,
+     15
+    ],
+    [
+     "Sprint 5",
+     15,
+     18
+    ],
+    [
+     "Sprint 6",
+     18,
+     21
+    ],
+    [
+     "Enero 2027",
+     21,
+     26
+    ]
+   ],
+   "descripcion": "Roadmap de Ikitech actualizado a diciembre: del Sprint 0 de preparación (3 de agosto) a la certificación de la Nueva App Inversiones (29 de enero de 2027). Rocket certifica su MVP el 23 de diciembre. La semana actual es la W18 (30 de noviembre al 4 de diciembre). Las fechas de los habilitadores del banco se toman del seguimiento de pendientes, que es la fuente más reciente."
   },
   "hoja_epicas_id": "1ppmnxwuSuAYu_wVHufkso09R5B5U84FxH-aPxkdUc1Q",
   "registro_riesgos_id": "1dz-XO0HHDgLIEV8HsWyXQdxLIC30WpR0",
@@ -22,12 +65,14 @@
   "mvp": {
    "rocket": "2026-12-23",
    "n4": "2027-01-29"
-  }
+  },
+  "col_peso": "Fecha",
+  "texto_avance_tecnico": "Mide el avance por hito del roadmap de Ikitech de diciembre: Cuenta Rocket al 58% (HUs del 1er MVP completadas) y Nueva App Inversiones al 42% (Hito 1: creación y transacciones de cuentas)."
  },
  "hero": {
   "titulo": "Cuenta Digital N4 y Rocket",
   "objetivo": "Construir junto con Ikitech la nueva app de Consubanco para abrir la Cuenta Digital N4 y las cuentas de inversión para menores de edad de Rocket. La entrega del MVP está planeada para el 23 de diciembre de 2026 en Cuenta Rocket y para el 29 de enero de 2027 en la Nueva App Inversiones.",
-  "contexto": "Estamos en la última semana del Sprint 3 Q4 de ClickUp (16 de noviembre al 7 de diciembre); el Sprint 4 Q4 va del 7 al 28 de diciembre. El plan de Ikitech, actualizado al 10 de noviembre, mantiene el fin de desarrollo al 25 de diciembre."
+  "contexto": "Estamos en la última semana del Sprint 3 Q4 de ClickUp (16 de noviembre al 7 de diciembre). El roadmap de Ikitech de diciembre confirma las fechas: Rocket cerró su desarrollo base el 30 de noviembre, entrega el módulo de transferencias SPEI y certifica el MVP el 23 de diciembre; la Nueva App Inversiones certifica el 29 de enero de 2027."
  },
  "rail": {
   "inicio": "2026-08-03",
@@ -43,43 +88,29 @@
    [
     "2026-09-11",
     "11 sep",
-    "Cierre Sprint 1: contenedor y PWA",
+    "Base de la app lista",
     "done",
     "b"
    ],
    [
-    "2026-10-02",
-    "2 oct",
-    "Cierre Sprint 2: review aprobado",
+    "2026-11-30",
+    "30 nov",
+    "Rocket H1: Core MVP",
     "done",
     "a"
-   ],
-   [
-    "2026-10-23",
-    "23 oct",
-    "Hito 1: Onboarding N4 (ajustado al 7 dic)",
-    "next",
-    "b"
-   ],
-   [
-    "2026-11-13",
-    "13 nov",
-    "Hito 2: Simulador y Consola Rocket (ajustado al 7 dic)",
-    "next",
-    "a"
-   ],
-   [
-    "2026-12-04",
-    "4 dic",
-    "Prueba de desempeño y carga",
-    "next",
-    "b"
    ],
    [
     "2026-12-23",
     "23 dic",
     "MVP Cuenta Rocket",
     "key",
+    "b"
+   ],
+   [
+    "2027-01-13",
+    "13 ene",
+    "Inversiones H1: cuentas",
+    "next",
     "a"
    ],
    [
@@ -87,7 +118,7 @@
     "29 ene",
     "MVP Nueva App Inversiones",
     "key",
-    "a end"
+    "b end"
    ]
   ]
  },
@@ -96,13 +127,13 @@
    "titulo": "Fechas de entrega del MVP",
    "estado": "curso",
    "etiqueta": "Nuevo",
-   "texto": "Se definieron las fechas de entrega del MVP: Cuenta Rocket el 23 de diciembre de 2026 y Nueva App Inversiones el 29 de enero de 2027. El MVP de Rocket considera 79 HUs marcadas como 1er MVP en ClickUp: 46 completadas, 15 en desarrollo (entre ellas 8 de transferencias) y 18 refinadas por iniciar."
+   "texto": "Fechas confirmadas en el roadmap de Ikitech de diciembre: Cuenta Rocket certifica su MVP el 23 de diciembre de 2026 y la Nueva App Inversiones el 29 de enero de 2027. Rocket cerró su desarrollo base el 30 de noviembre (95%, salvo transferencias); el módulo de transferencias SPEI se adelantó al 10–11 de diciembre, siempre que lleguen los insumos del banco. En ClickUp, el 1er MVP de Rocket tiene 79 HUs: 46 completadas, 15 en desarrollo y 18 por iniciar."
   },
   {
-   "titulo": "Ambiente de pruebas",
+   "titulo": "Certificación de Rocket con servicios reales",
    "estado": "dep",
    "etiqueta": "Requiere atención",
-   "texto": "Buen avance: el 10 de noviembre quedaron levantados los ambientes, el 12 se integró el inicio de sesión real con geolocalización y el 13 se entregó el código al ambiente del banco. Al 18 de noviembre el banco ya entregó los servicios y credenciales de las operaciones nuevas, y QA ejecutó con éxito los casos de bienvenida, contacto y código SMS de N4. El siguiente paso es estabilizar el ambiente de pruebas para las pruebas de punta a punta antes del 7 de diciembre."
+   "texto": "Para certificar el 23 de diciembre, Rocket debe dejar de usar simuladores y conectarse a los servicios reales del banco: verificación de identidad, expediente y asociación menor–tutor, sesión del menor, usuarios de la consola y Token Digital. Además, la capa de servicios de la app debe quedar en los ambientes de QA y producción, comprometidos al 11 de diciembre. Ikitech pide al Comité aprobar guardias del 18 de diciembre al 8 de enero."
   },
   {
    "titulo": "Definiciones de Rocket",
@@ -137,107 +168,58 @@
  ],
  "proyectos": [
   [
-   "Proyecto 1: Nueva App Inversiones (N4)",
-   "Peso 50% del programa",
-   40.5,
+   "Cuenta Rocket",
+   "MVP el 23 de diciembre · avance por HU del 1er MVP",
+   58,
    "En progreso",
    [
     [
-     "Front de los journeys N4",
-     "React 19 / Vite",
-     20,
+     "Hito 1: Core Rocket MVP",
+     "Desarrollo cerrado contra simuladores, salvo transferencias",
+     "30 nov",
      95,
      "En progreso"
     ],
     [
-     "Textos y recursos dinámicos",
-     "Server-Driven UI vía CDN",
-     10,
-     100,
-     "Completado"
-    ],
-    [
-     "Integración con Incode",
-     "Selfie, INE y prueba de vida",
-     20,
-     80,
+     "Hito 2: Módulo transaccional SPEI",
+     "Envío y agenda en integración; límites ya construidos",
+     "10–11 dic",
+     30,
      "En progreso"
     ],
     [
-     "APIs del banco",
-     "Core, RENAPO y Secoban",
-     20,
-     15,
-     "Con dependencia"
-    ],
-    [
-     "Dashboard y movimientos",
-     "Sprint 4",
-     10,
-     0,
-     "Proyectado"
-    ],
-    [
-     "Simulador de inversiones",
-     "Sprint 4",
-     10,
-     0,
-     "Proyectado"
-    ],
-    [
-     "Aclaraciones con Salesforce",
-     "Sprint 5",
-     5,
-     0,
-     "Proyectado"
-    ],
-    [
-     "Estados de cuenta y constancias",
-     "Sprint 6",
-     5,
+     "Hito 3: Certificación QA de punta a punta",
+     "Con servicios reales del banco",
+     "23 dic",
      0,
      "Proyectado"
     ]
    ]
   ],
   [
-   "Proyecto 2: Ecosistema Rocket",
-   "Peso 50% del programa",
-   48.0,
-   "Con dependencia",
+   "Nueva App Inversiones",
+   "MVP el 29 de enero de 2027 · avance reportado del Hito 1",
+   42,
+   "En progreso",
    [
     [
-     "Front del tutor",
-     "Onboarding y Home “Mi Tripulación”",
-     25,
-     85,
-     "Con dependencia"
-    ],
-    [
-     "Consola del menor en CDN",
-     "Server-Driven UI, temas Espacio y Océano",
-     15,
-     100,
-     "Completado"
-    ],
-    [
-     "Integración con Incode",
-     "Re-KYC del tutor y biometría",
-     30,
-     90,
+     "Hito 1: Creación y transacciones de cuentas",
+     "Reutiliza el 75% de Rocket (registro, biometría, seguridad y transferencias)",
+     "13 ene",
+     42,
      "En progreso"
     ],
     [
-     "APIs Core ICBS y Salesforce",
-     "Integración y QA",
-     30,
-     10,
-     "Con dependencia"
+     "Hito 2: Simulación, pagaré y dashboard",
+     "Integración completa en QA",
+     "22 ene",
+     0,
+     "Proyectado"
     ],
     [
-     "Naves y Misiones",
-     "Gamificación · Sprints 4 y 5",
-     0,
+     "Hito 3: Certificación QA de punta a punta",
+     "Salida en enero de 2027",
+     "29 ene",
      0,
      "Proyectado"
     ]
@@ -247,50 +229,50 @@
  "deps": [
   [
    "CSB-DEP-01",
-   "Nuevas APIs de enrolamiento",
-   "Raúl Uribe (CSB)",
-   50,
-   "En desarrollo",
+   "Servicios del banco para Rocket",
+   "Core y TI de Consubanco",
+   85,
+   "En curso",
    "curso",
    "#4F86C6",
-   "El banco ya entregó los servicios de ambientes y credenciales, simulación y contratación de inversiones, apartados de ahorro y evidencia de INE (18 nov).",
-   "Validar en el ambiente de pruebas cada operación entregada."
+   "22 de 26 servicios entregados o en pruebas: apartados de ahorro en QA, asociación menor–tutor y usuario del menor en la consola (1 dic) y notificaciones push en pruebas. En curso: transferencias SPEI y Token Digital (11 dic) y el producto Rocket en el core.",
+   "Tener los servicios reales en QA para certificar el 23 de diciembre."
   ],
   [
    "CSB-DEP-02",
-   "Definiciones de Rocket",
-   "POs de negocio",
-   50,
+   "Definiciones de negocio",
+   "Negocio, PLD y Legal",
+   65,
    "Requiere atención",
    "dep",
    "#E75301",
-   "44 de 69 pendientes de seguimiento cerrados o entregados. En curso: transferencias, acta de nacimiento, contratos y expediente, cuestionario KYC y producto Rocket en el core.",
-   "Cerrar a tiempo los pendientes del MVP de Rocket (23 dic)."
+   "22 de 34 definiciones cerradas. En curso: cuestionario KYC y riesgo PLD (4 dic), contratos y expediente (4 dic), formato del pagaré con sello NOM-151 y tasas, plazos y límites de inversión (28 dic).",
+   "Cerrar KYC/PLD y contratos esta semana y el formato del pagaré para el Hito 2 de Inversiones."
   ],
   [
    "CSB-DEP-03",
-   "Ambientes en la nube (GCP)",
-   "Equipo de Cloud CSB",
+   "Ambientes y soporte de fin de año",
+   "TI y Comité de Consubanco",
    50,
    "Requiere atención",
    "dep",
    "#E75301",
-   "Cloud Run, PostgreSQL 17, Secret Manager y certificado SSL para el ambiente de QA.",
-   "Entregar URLs, secretos y certificado del ambiente de QA."
+   "Ambientes de QA y producción comprometidos al 11 de diciembre. Ikitech pide al Comité aprobar guardias del 18 de diciembre al 8 de enero para la certificación y la salida.",
+   "Confirmar ambientes al 11 de diciembre y aprobar las guardias de fin de año."
   ]
  ],
  "gantt_master": [
   [
-   "Proyecto 1: Nueva App Inversiones (N4)",
-   "#4F86C6",
-   "Peso 50% · avance 40.5%",
+   "Cuenta Rocket",
+   "#E75301",
+   "MVP · certificación el 23 de diciembre",
    [
     [
-     "Front de los journeys N4",
-     "IkiTech Front",
-     20,
+     "Hito 1: Core Rocket MVP",
+     "Ikitech · línea base 17 nov",
+     0,
      95,
-     "En progreso",
+     "Cerrado contra simuladores el 30 nov",
      [
       [
        "prep",
@@ -300,155 +282,48 @@
       [
        "done",
        3,
-       9
+       16
       ],
-      [
-       "cur",
-       10,
-       10
-      ]
-     ]
-    ],
-    [
-     "Textos y recursos dinámicos",
-     "IkiTech BFF",
-     10,
-     100,
-     "Completado",
-     [
-      [
-       "prep",
-       0,
-       2
-      ],
-      [
-       "done",
-       3,
-       7
-      ]
-     ]
-    ],
-    [
-     "Integración con Incode",
-     "IkiTech / Incode",
-     20,
-     80,
-     "En progreso",
-     [
-      [
-       "done",
-       4,
-       9
-      ],
-      [
-       "cur",
-       10,
-       10
-      ]
-     ]
-    ],
-    [
-     "APIs del banco (Core, RENAPO, Secoban)",
-     "IkiTech / CSB",
-     20,
-     15,
-     "Requiere ambiente QA",
-     [
-      [
-       "done",
-       6,
-       7
-      ],
-      [
-       "dep",
-       8,
-       10
-      ],
-      [
-       "risk",
-       11,
-       11
-      ]
-     ]
-    ],
-    [
-     "Hito 1: Onboarding N4 de punta a punta",
-     "IkiTech / CSB QA",
-     0,
-     0,
-     "Proyectado · Sprint 3",
-     [
       [
        "ms",
-       10,
-       11
+       17,
+       17
       ]
      ],
      "ms"
     ],
     [
-     "Dashboard y movimientos",
-     "IkiTech Front / BFF",
-     10,
+     "Hito 2: Módulo transaccional SPEI",
+     "Alcance nuevo · antes 18 dic",
      0,
-     "Proyectado · Sprint 4",
+     30,
+     "En integración",
      [
       [
-       "proj",
-       12,
-       14
-      ]
-     ]
-    ],
-    [
-     "Simulador de inversiones",
-     "IkiTech / Core",
-     10,
-     0,
-     "Proyectado · Sprint 4",
-     [
-      [
-       "proj",
-       12,
-       14
-      ]
-     ]
-    ],
-    [
-     "Aclaraciones con Salesforce CRM",
-     "IkiTech / SF CRM",
-     5,
-     0,
-     "Proyectado · Sprint 5",
-     [
-      [
-       "proj",
-       15,
+       "cur",
+       16,
        17
+      ],
+      [
+       "ms",
+       18,
+       18
       ]
-     ]
+     ],
+     "ms"
     ],
     [
-     "Estados de cuenta y constancias",
-     "IkiTech BFF / Core",
-     5,
+     "Hito 3: Certificación QA de punta a punta",
+     "Ikitech / CSB QA · línea base 30 nov",
      0,
-     "Proyectado · Sprint 6",
+     0,
+     "Programado · 23 dic",
      [
       [
-       "proj",
-       18,
-       20
-      ]
-     ]
-    ],
-    [
-     "Hito 3: Fin de desarrollo",
-     "IkiTech / CSB",
-     0,
-     0,
-     "Lista para UAT y Friends & Family",
-     [
+       "risk",
+       19,
+       19
+      ],
       [
        "ms",
        20,
@@ -460,16 +335,16 @@
    ]
   ],
   [
-   "Proyecto 2: Ecosistema Rocket",
-   "#E75301",
-   "Peso 50% · avance 48%",
+   "Nueva App Inversiones",
+   "#4F86C6",
+   "MVP · certificación el 29 de enero de 2027",
    [
     [
-     "Front del tutor (onboarding y Home)",
-     "IkiTech Front",
-     25,
-     85,
-     "Requiere definiciones",
+     "Base de la app y onboarding N4",
+     "Ikitech",
+     0,
+     0,
+     "Reutilizada por Rocket",
      [
       [
        "prep",
@@ -479,172 +354,242 @@
       [
        "done",
        3,
-       7
-      ],
-      [
-       "dep",
-       8,
-       10
-      ],
-      [
-       "risk",
-       11,
-       11
+       16
       ]
      ]
     ],
     [
-     "Consola del menor en CDN",
-     "IkiTech BFF",
-     15,
-     100,
-     "Completado",
+     "Hito 1: Creación y transacciones de cuentas",
+     "Ikitech · línea base 17 nov",
+     0,
+     42,
+     "En progreso · 13 ene",
      [
-      [
-       "prep",
-       0,
-       2
-      ],
-      [
-       "done",
-       3,
-       7
-      ]
-     ]
-    ],
-    [
-     "Integración con Incode (Re-KYC tutor)",
-     "IkiTech / Incode",
-     30,
-     90,
-     "En progreso",
-     [
-      [
-       "done",
-       4,
-       9
-      ],
       [
        "cur",
-       10,
-       10
-      ]
-     ]
-    ],
-    [
-     "APIs Core ICBS y Salesforce",
-     "IkiTech / PO",
-     30,
-     10,
-     "Requiere definiciones",
-     [
-      [
-       "done",
-       6,
-       7
+       17,
+       17
       ],
-      [
-       "dep",
-       8,
-       10
-      ],
-      [
-       "risk",
-       11,
-       11
-      ]
-     ]
-    ],
-    [
-     "Naves y Misiones (gamificación)",
-     "IkiTech / CSB",
-     0,
-     0,
-     "Proyectado · Sprints 4 y 5",
-     [
       [
        "proj",
-       12,
-       15
-      ]
-     ]
-    ],
-    [
-     "Consola Rocket lista para UAT",
-     "IkiTech / CSB",
-     0,
-     0,
-     "Hito",
-     [
+       18,
+       22
+      ],
       [
        "ms",
-       15,
-       15
+       23,
+       23
       ]
      ],
      "ms"
+    ],
+    [
+     "Hito 2: Simulación, pagaré y dashboard",
+     "Ikitech / Core ICBS",
+     0,
+     0,
+     "Programado · 22 ene",
+     [
+      [
+       "proj",
+       21,
+       23
+      ],
+      [
+       "ms",
+       24,
+       24
+      ]
+     ],
+     "ms"
+    ],
+    [
+     "Hito 3: Certificación QA de punta a punta",
+     "Ikitech / CSB QA · línea base 28 dic",
+     0,
+     0,
+     "Programado · 29 ene",
+     [
+      [
+       "ms",
+       25,
+       25
+      ]
+     ],
+     "key"
     ]
    ]
   ],
   [
    "Habilitadores del banco",
    "#1B355D",
-   "Entregables de Consubanco",
+   "Fechas del seguimiento de pendientes (más reciente)",
    [
     [
-     "CSB-DEP-01: Nuevas APIs de enrolamiento",
-     "Raúl Uribe (CSB)",
+     "Producto Rocket en el core",
+     "Core ICBS",
      0,
-     50,
-     "En desarrollo",
+     0,
+     "En curso",
      [
       [
-       "done",
-       6,
-       9
-      ],
-      [
-       "cur",
-       10,
-       10
+       "dep",
+       15,
+       17
       ]
      ]
     ],
     [
-     "CSB-DEP-02: Definiciones de Rocket",
-     "POs de negocio",
+     "Apartados de ahorro en QA",
+     "Core ICBS",
      0,
-     50,
-     "Requiere atención",
+     0,
+     "En curso · liberado a QA el 1 dic",
      [
       [
-       "ok",
-       7,
-       8
-      ],
-      [
        "dep",
-       9,
-       10
+       13,
+       17
       ]
      ]
     ],
     [
-     "CSB-DEP-03: Ambientes en GCP",
-     "Equipo de Cloud CSB",
+     "Asociación menor–tutor",
+     "Core ICBS / CRM",
      0,
-     50,
-     "Requiere atención",
+     0,
+     "En curso · entrega 1 dic",
      [
       [
-       "done",
-       3,
-       8
-      ],
+       "dep",
+       13,
+       17
+      ]
+     ]
+    ],
+    [
+     "Usuario del menor en la consola",
+     "Integraciones",
+     0,
+     0,
+     "En curso · entrega 1 dic",
+     [
       [
        "dep",
-       9,
-       10
+       14,
+       17
+      ]
+     ]
+    ],
+    [
+     "Cuestionario KYC y riesgo PLD",
+     "PLD / negocio",
+     0,
+     0,
+     "En curso · 4 dic",
+     [
+      [
+       "dep",
+       14,
+       17
+      ]
+     ]
+    ],
+    [
+     "Contratos y expediente digital",
+     "Negocio",
+     0,
+     0,
+     "En curso · 4 dic",
+     [
+      [
+       "dep",
+       14,
+       17
+      ]
+     ]
+    ],
+    [
+     "Transferencias SPEI y Token Digital",
+     "Core / Redes y Seguridad",
+     0,
+     0,
+     "En curso · 11 dic",
+     [
+      [
+       "dep",
+       15,
+       18
+      ]
+     ]
+    ],
+    [
+     "Notificaciones push",
+     "Banco / Integración",
+     0,
+     0,
+     "En pruebas",
+     [
+      [
+       "dep",
+       15,
+       17
+      ]
+     ]
+    ],
+    [
+     "Ambientes de QA y producción",
+     "TI de Consubanco",
+     0,
+     0,
+     "Comprometido · 11 dic",
+     [
+      [
+       "dep",
+       16,
+       18
+      ]
+     ]
+    ],
+    [
+     "Guardias de fin de año",
+     "Comité Consubanco",
+     0,
+     0,
+     "Por definir · 18 dic a 8 ene",
+     [
+      [
+       "proj",
+       19,
+       22
+      ]
+     ]
+    ],
+    [
+     "Pagaré con sello NOM-151",
+     "Negocio / Legal",
+     0,
+     0,
+     "Pendiente · venció el 30 nov",
+     [
+      [
+       "dep",
+       16,
+       17
+      ]
+     ]
+    ],
+    [
+     "Tasas, plazos y límites de inversión",
+     "Core ICBS",
+     0,
+     0,
+     "Programado · 28 dic",
+     [
+      [
+       "proj",
+       19,
+       21
       ]
      ]
     ]
@@ -654,51 +599,45 @@
  "hitos_plan": [
   [
    "11 sep 2026",
-   "Cierre del Sprint 1",
-   "Contenedor Flutter y PWA listos; inicio del mapeo de APIs",
+   "Base de la app",
+   "Contenedor y PWA listos; inicio del mapeo de APIs",
    "2026-09-11"
   ],
   [
-   "2 oct 2026",
-   "Cierre del Sprint 2",
-   "Review aprobado al 100% con reconocimiento a la calidad visual",
-   "2026-10-02"
+   "30 nov 2026",
+   "Rocket Hito 1: Core Rocket MVP",
+   "Desarrollo cerrado contra simuladores, salvo transferencias (95%). Línea base: 17 de noviembre",
+   "2026-11-30"
   ],
   [
-   "23 oct 2026",
-   "Hito 1: Onboarding N4",
-   "Enrolamiento N4 de punta a punta. 7 de 11 HUs de N4 completadas; lo pendiente pasó al Sprint 3 Q4 con cierre ajustado al 7 de diciembre",
-   "2026-10-23"
-  ],
-  [
-   "13 nov 2026",
-   "Hito 2: Simulador y Consola Rocket",
-   "Simulador de inversiones y consola web del menor. Pantalla de carga e inicio de sesión de la consola listos; lo pendiente pasó al Sprint 3 Q4 con cierre ajustado al 7 de diciembre",
-   "2026-11-13"
-  ],
-  [
-   "4 dic 2026",
-   "Prueba de desempeño",
-   "500 solicitudes por segundo con respuesta p95 de 900 ms o menos (Sprint 5)",
-   "2026-12-04"
+   "10–11 dic 2026",
+   "Rocket Hito 2: Módulo transaccional SPEI",
+   "Alcance nuevo: envío, agenda, límites y Token Digital. Ikitech lo planeó al 18 de diciembre; el seguimiento del 1 de diciembre lo adelanta al 10–11, siempre que lleguen los insumos del banco",
+   "2026-12-11"
   ],
   [
    "23 dic 2026",
-   "Entrega del MVP de Cuenta Rocket",
-   "79 HUs marcadas como 1er MVP en ClickUp: apertura del tutor, cuenta en la app, consola del menor y transferencias",
+   "Rocket Hito 3: Certificación QA (MVP Cuenta Rocket)",
+   "Certificar de punta a punta con servicios reales del banco. Línea base: 30 de noviembre",
    "2026-12-23",
    "key"
   ],
   [
-   "25 dic 2026",
-   "Fin de desarrollo (plan de Ikitech)",
-   "App lista para UAT y Friends & Family (Sprint 6)",
-   "2026-12-25"
+   "13 ene 2027",
+   "Inversiones Hito 1: Creación y transacciones de cuentas",
+   "Reutiliza el 75% de Rocket. Línea base: 17 de noviembre",
+   "2027-01-13"
+  ],
+  [
+   "22 ene 2027",
+   "Inversiones Hito 2: Simulación, pagaré y dashboard",
+   "Integración completa en QA",
+   "2027-01-22"
   ],
   [
    "29 ene 2027",
-   "Entrega del MVP de la Nueva App Inversiones",
-   "Cuenta Digital N4, inicio de sesión, Home principal, simulador e inversiones",
+   "Inversiones Hito 3: Certificación QA (MVP Nueva App Inversiones)",
+   "Salida de enero. Línea base: 28 de diciembre",
    "2027-01-29",
    "key"
   ]
@@ -793,7 +732,7 @@
    [
     "Conexión con el Core ICBS para Misiones y Naves de ahorro con recompensas"
    ],
-   "Prueba de desempeño y carga en GCP",
+   "Rocket Hito 1: Core MVP (30 nov)",
    "curso"
   ],
   [
@@ -801,13 +740,28 @@
    "7 – 25 dic",
    "SP4-Q4",
    [
-    "Firma de contratos con Incode (NOM-151)",
-    "Regresión automatizada sin errores"
+    "Creación y transacciones de cuentas (reutiliza el 75% de Rocket)"
    ],
    [
-    "Fin de desarrollo; lista para UAT y Friends & Family"
+    "Módulo transaccional SPEI y Token Digital",
+    "Certificación QA de punta a punta con servicios reales"
    ],
-   "Hito 3: Fin de desarrollo",
+   "Rocket Hito 2 SPEI y Hito 3: MVP Cuenta Rocket (23 dic)",
+   "programada"
+  ],
+  [
+   "Enero 2027",
+   "28 dic – 29 ene",
+   "SP1-Q1",
+   [
+    "Hito 1: creación y transacciones de cuentas (13 ene)",
+    "Hito 2: simulación, pagaré y dashboard (22 ene)",
+    "Hito 3: certificación QA (29 ene)"
+   ],
+   [
+    "Estabilización después de la certificación"
+   ],
+   "MVP Nueva App Inversiones (29 ene)",
    "programada"
   ]
  ],

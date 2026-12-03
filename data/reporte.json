@@ -133,13 +133,13 @@
    "titulo": "Certificación de Rocket con servicios reales",
    "estado": "dep",
    "etiqueta": "Requiere atención",
-   "texto": "Para certificar el 23 de diciembre, Rocket debe dejar de usar simuladores y conectarse a los servicios reales del banco: verificación de identidad, expediente y asociación menor–tutor, sesión del menor, usuarios de la consola y Token Digital. Además, la capa de servicios de la app debe quedar en los ambientes de QA y producción, comprometidos al 11 de diciembre. Ikitech pide al Comité aprobar guardias del 18 de diciembre al 8 de enero."
+   "texto": "Para certificar el 23 de diciembre, Rocket debe dejar de usar simuladores y conectarse a los servicios reales del banco. Ya se cerraron la asociación menor–tutor y el usuario del menor en la consola; faltan la verificación de identidad, la sesión del menor y el Token Digital. Además, la capa de servicios de la app debe quedar en los ambientes de QA y producción, comprometidos al 11 de diciembre. Ikitech pide al Comité aprobar guardias del 18 de diciembre al 8 de enero."
   },
   {
    "titulo": "Definiciones de Rocket",
    "estado": "dep",
    "etiqueta": "Requiere atención",
-   "texto": "De 69 pendientes registrados con negocio y TI, 44 ya están cerrados o entregados. Siguen en curso: las pruebas integradas de transferencias (10 y 11 de diciembre), la lectura del acta de nacimiento con una solución propia (a partir de la semana del 7 de diciembre), los contratos y el expediente, el cuestionario KYC con PLD, las notificaciones push y la creación del producto Rocket en el core."
+   "texto": "De 69 pendientes registrados con negocio y TI, 47 ya están cerrados o entregados (3 más que la semana pasada). El 1 de diciembre se cerraron la asociación menor–tutor, el alta del usuario del menor en la consola, los apartados de ahorro y los datos fiscales. Siguen en curso: el cuestionario KYC con PLD y los contratos y expediente (4 de diciembre), las pruebas integradas de transferencias (10 y 11 de diciembre), la lectura del acta de nacimiento con una solución propia (a partir de la semana del 7 de diciembre), las notificaciones push (ya en pruebas) y la creación del producto Rocket en el core."
   },
   {
    "titulo": "Home principal de la app",
@@ -231,12 +231,12 @@
    "CSB-DEP-01",
    "Servicios del banco para Rocket",
    "Core y TI de Consubanco",
-   85,
-   "En curso",
+   96,
+   "Casi listo",
    "curso",
    "#4F86C6",
-   "22 de 26 servicios entregados o en pruebas: apartados de ahorro en QA, asociación menor–tutor y usuario del menor en la consola (1 dic) y notificaciones push en pruebas. En curso: transferencias SPEI y Token Digital (11 dic) y el producto Rocket en el core.",
-   "Tener los servicios reales en QA para certificar el 23 de diciembre."
+   "25 de 26 servicios técnicos ya cerrados o entregados. El 1 de diciembre se cerraron la asociación menor–tutor, el alta del usuario del menor en la consola, los apartados de ahorro y los datos fiscales. Solo sigue en curso la política de resguardo de la evidencia de la INE. Del lado de la integración avanzan las transferencias SPEI y el Token Digital (10–11 dic) y las notificaciones push, que ya están en pruebas.",
+   "Probar en QA los servicios cerrados y confirmar por escrito el resguardo de la INE."
   ],
   [
    "CSB-DEP-02",
@@ -246,7 +246,7 @@
    "Requiere atención",
    "dep",
    "#E75301",
-   "22 de 34 definiciones cerradas. En curso: cuestionario KYC y riesgo PLD (4 dic), contratos y expediente (4 dic), formato del pagaré con sello NOM-151 y tasas, plazos y límites de inversión (28 dic).",
+   "22 de 34 definiciones cerradas. En curso esta semana (4 dic): cuestionario KYC y riesgo PLD, contratos y expediente, reglas de rendimiento de los apartados, timbrado del estado de cuenta del menor y mensaje cuando un estado de cuenta no esté disponible. Más adelante: formato del pagaré con sello NOM-151 y tasas, plazos y límites de inversión (28 dic).",
    "Cerrar KYC/PLD y contratos esta semana y el formato del pagaré para el Hito 2 de Inversiones."
   ],
   [
@@ -444,10 +444,10 @@
      "Core ICBS",
      0,
      0,
-     "En curso · liberado a QA el 1 dic",
+     "Cerrado · 1 dic",
      [
       [
-       "dep",
+       "ok",
        13,
        17
       ]
@@ -458,10 +458,10 @@
      "Core ICBS / CRM",
      0,
      0,
-     "En curso · entrega 1 dic",
+     "Cerrado · 1 dic",
      [
       [
-       "dep",
+       "ok",
        13,
        17
       ]
@@ -472,10 +472,10 @@
      "Integraciones",
      0,
      0,
-     "En curso · entrega 1 dic",
+     "Cerrado · 1 dic",
      [
       [
-       "dep",
+       "ok",
        14,
        17
       ]
@@ -528,7 +528,7 @@
      "Banco / Integración",
      0,
      0,
-     "En pruebas",
+     "Credenciales enviadas · en pruebas",
      [
       [
        "dep",
@@ -1125,6 +1125,12 @@
    "1 dic",
    "Rocket",
    "37 HUs de Rocket completadas en desarrollo: apertura del tutor, cuenta en la app y consola del menor; pruebas de QA en curso"
+  ],
+  [
+   "2026-12-01",
+   "1 dic",
+   "Servicios",
+   "Cerrados la asociación menor–tutor, el alta del usuario del menor en la consola, los apartados de ahorro y los datos fiscales de Rocket"
   ]
  ],
  "equipo": [
